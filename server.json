@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "online.aielm/aielm",
+  "title": "AI ELM",
+  "description": "Reads your car through the AI ELM app and an OBD2 adapter: fault codes, live data, reports",
+  "version": "0.2.0",
+  "websiteUrl": "https://aielm.online",
+  "icons": [{ "src": "https://aielm.online/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://aielm.online/mcp/car" },
+    { "type": "streamable-http", "url": "https://aielm.online/mcp" }
+  ]
+}
